@@ -1,0 +1,1209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Growth Partners Agency | Elite Marketing Growth Solutions</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: #0a0a0a;
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            background: rgba(10, 10, 10, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .nav-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 1.5rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #60a5fa, #a78bfa);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: -0.5px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2.5rem;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: #9ca3af;
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #ffffff;
+        }
+
+        .cta-nav {
+            background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+            padding: 0.7rem 1.5rem;
+            border-radius: 8px;
+            color: white !important;
+            font-weight: 600;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .cta-nav:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(59, 130, 246, 0.3);
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            padding: 8rem 2rem 4rem;
+            background: radial-gradient(ellipse at top, rgba(59, 130, 246, 0.15), transparent 50%);
+        }
+
+        .hero-content {
+            max-width: 1200px;
+            text-align: center;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            font-size: 4.5rem;
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            background: linear-gradient(135deg, #ffffff, #9ca3af);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: -2px;
+        }
+
+        .hero .highlight {
+            background: linear-gradient(135deg, #60a5fa, #a78bfa);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            font-size: 1.4rem;
+            color: #9ca3af;
+            margin-bottom: 3rem;
+            line-height: 1.6;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+            color: white;
+            padding: 1rem 2.5rem;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+            display: inline-block;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(59, 130, 246, 0.4);
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.05);
+            color: white;
+            padding: 1rem 2.5rem;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            display: inline-block;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+
+        /* Social Proof */
+        .social-proof {
+            padding: 2rem 2rem 4rem;
+            text-align: center;
+        }
+
+        .social-proof p {
+            color: #6b7280;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .stats {
+            display: flex;
+            gap: 3rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .stat {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #60a5fa, #a78bfa);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .stat-label {
+            color: #9ca3af;
+            font-size: 0.95rem;
+            margin-top: 0.5rem;
+        }
+
+        /* Programs Section */
+        .programs {
+            padding: 6rem 2rem;
+            background: rgba(255, 255, 255, 0.02);
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-header h2 {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            letter-spacing: -1px;
+        }
+
+        .section-header p {
+            color: #9ca3af;
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .programs-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .program-card {
+            background: linear-gradient(135deg, rgba(59, 130, 246, 0.05), rgba(139, 92, 246, 0.05));
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 20px;
+            padding: 3rem;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.4s;
+        }
+
+        .program-card:hover {
+            transform: translateY(-8px);
+            border-color: rgba(59, 130, 246, 0.3);
+            box-shadow: 0 20px 60px rgba(59, 130, 246, 0.2);
+        }
+
+        .program-card.featured {
+            background: linear-gradient(135deg, rgba(59, 130, 246, 0.1), rgba(139, 92, 246, 0.1));
+            border: 2px solid rgba(59, 130, 246, 0.3);
+        }
+
+        .program-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+            padding: 0.4rem 1rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .program-card h3 {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .program-price {
+            font-size: 3rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #60a5fa, #a78bfa);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 1.5rem;
+        }
+
+        .program-description {
+            color: #9ca3af;
+            line-height: 1.7;
+            margin-bottom: 2rem;
+            font-size: 1.05rem;
+        }
+
+        .program-features {
+            list-style: none;
+            margin-bottom: 2.5rem;
+        }
+
+        .program-features li {
+            padding: 0.8rem 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            color: #d1d5db;
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+        }
+
+        .program-features li:before {
+            content: "→";
+            color: #60a5fa;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        /* How It Works Section */
+        .how-it-works {
+            padding: 6rem 2rem;
+            background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(59, 130, 246, 0.03) 50%, rgba(0, 0, 0, 0) 100%);
+        }
+
+        .process-timeline {
+            max-width: 1000px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .process-timeline:before {
+            content: "";
+            position: absolute;
+            left: 50px;
+            top: 60px;
+            bottom: 60px;
+            width: 2px;
+            background: linear-gradient(180deg, #3b82f6, #8b5cf6);
+        }
+
+        .process-step {
+            display: flex;
+            gap: 3rem;
+            margin-bottom: 4rem;
+            position: relative;
+        }
+
+        .process-step:last-child {
+            margin-bottom: 0;
+        }
+
+        .step-number {
+            min-width: 100px;
+            height: 100px;
+            background: linear-gradient(135deg, rgba(59, 130, 246, 0.2), rgba(139, 92, 246, 0.2));
+            border: 2px solid rgba(59, 130, 246, 0.3);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            font-weight: 800;
+            color: #60a5fa;
+            flex-shrink: 0;
+            position: relative;
+            z-index: 2;
+            transition: all 0.4s;
+        }
+
+        .process-step:hover .step-number {
+            transform: scale(1.1);
+            background: linear-gradient(135deg, rgba(59, 130, 246, 0.3), rgba(139, 92, 246, 0.3));
+            box-shadow: 0 0 40px rgba(59, 130, 246, 0.4);
+        }
+
+        .step-content {
+            flex: 1;
+            background: rgba(20, 20, 20, 0.6);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 16px;
+            padding: 2rem;
+            transition: all 0.3s;
+        }
+
+        .step-content:hover {
+            border-color: rgba(59, 130, 246, 0.3);
+            transform: translateX(10px);
+        }
+
+        .step-content h3 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: #ffffff;
+        }
+
+        .step-content p {
+            color: #9ca3af;
+            line-height: 1.7;
+            font-size: 1.05rem;
+            margin-bottom: 1rem;
+        }
+
+        .step-duration {
+            display: inline-block;
+            background: rgba(59, 130, 246, 0.1);
+            border: 1px solid rgba(59, 130, 246, 0.3);
+            padding: 0.4rem 1rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #60a5fa;
+        }
+
+        /* FAQ Section */
+        .faq-section {
+            padding: 6rem 2rem;
+            background: rgba(0, 0, 0, 0.5);
+        }
+
+        .faq-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: rgba(20, 20, 20, 0.6);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 12px;
+            margin-bottom: 1rem;
+            overflow: hidden;
+            transition: all 0.3s;
+        }
+
+        .faq-item:hover {
+            border-color: rgba(59, 130, 246, 0.2);
+        }
+
+        .faq-question {
+            padding: 1.8rem 2rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            user-select: none;
+        }
+
+        .faq-question h3 {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #ffffff;
+            margin: 0;
+        }
+
+        .faq-toggle {
+            font-size: 1.8rem;
+            color: #60a5fa;
+            font-weight: 300;
+            transition: transform 0.3s;
+            flex-shrink: 0;
+        }
+
+        .faq-item.active .faq-toggle {
+            transform: rotate(45deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease, padding 0.4s ease;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+            padding: 0 2rem 1.8rem;
+        }
+
+        .faq-answer p {
+            color: #9ca3af;
+            line-height: 1.8;
+            font-size: 1.05rem;
+        }
+
+        /* Testimonials Section */
+        .testimonials {
+            padding: 6rem 2rem;
+            background: #000000;
+        }
+
+        .testimonials-grid {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+            gap: 2rem;
+        }
+
+        .testimonial-card {
+            background: linear-gradient(135deg, rgba(30, 30, 30, 0.8), rgba(20, 20, 20, 0.9));
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: 16px;
+            padding: 2.5rem;
+            transition: all 0.4s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .testimonial-card:before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+            transform: scaleX(0);
+            transition: transform 0.4s;
+        }
+
+        .testimonial-card:hover:before {
+            transform: scaleX(1);
+        }
+
+        .testimonial-card:hover {
+            transform: translateY(-8px);
+            border-color: rgba(59, 130, 246, 0.3);
+            box-shadow: 0 20px 60px rgba(59, 130, 246, 0.15);
+        }
+
+        .featured-testimonial {
+            border: 2px solid rgba(59, 130, 246, 0.2);
+            background: linear-gradient(135deg, rgba(59, 130, 246, 0.08), rgba(139, 92, 246, 0.08));
+        }
+
+        .testimonial-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 1.5rem;
+            gap: 1rem;
+        }
+
+        .company-info h4 {
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin-bottom: 0.3rem;
+            color: #ffffff;
+        }
+
+        .industry {
+            color: #9ca3af;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        .growth-badge {
+            background: linear-gradient(135deg, #10b981, #059669);
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            white-space: nowrap;
+            box-shadow: 0 4px 15px rgba(16, 185, 129, 0.3);
+        }
+
+        .testimonial-text {
+            color: #d1d5db;
+            line-height: 1.8;
+            font-size: 1.05rem;
+            margin-bottom: 2rem;
+            font-style: italic;
+        }
+
+        .testimonial-footer {
+            margin-bottom: 1.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .author {
+            font-weight: 700;
+            font-size: 1.1rem;
+            margin-bottom: 0.3rem;
+            color: #ffffff;
+        }
+
+        .position {
+            color: #9ca3af;
+            font-size: 0.9rem;
+        }
+
+        .metrics {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .metric {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .metric-value {
+            font-size: 1.3rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #60a5fa, #a78bfa);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 0.3rem;
+        }
+
+        .metric-label {
+            color: #6b7280;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* Community Section */
+        .community {
+            padding: 6rem 2rem;
+            text-align: center;
+        }
+
+        .community-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .community h2 {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+        }
+
+        .community p {
+            color: #9ca3af;
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            line-height: 1.7;
+        }
+
+        .discord-btn {
+            background: #5865f2;
+            color: white;
+            padding: 1.2rem 3rem;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            display: inline-block;
+            transition: all 0.3s;
+        }
+
+        .discord-btn:hover {
+            background: #4752c4;
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(88, 101, 242, 0.4);
+        }
+
+        /* CTA Section */
+        .cta-section {
+            padding: 6rem 2rem;
+            background: linear-gradient(135deg, rgba(59, 130, 246, 0.1), rgba(139, 92, 246, 0.1));
+            text-align: center;
+        }
+
+        .cta-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .cta-section h2 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+        }
+
+        .cta-section p {
+            color: #9ca3af;
+            font-size: 1.3rem;
+            margin-bottom: 2.5rem;
+        }
+
+        /* Footer */
+        footer {
+            padding: 3rem 2rem;
+            background: rgba(0, 0, 0, 0.5);
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .footer-links a {
+            color: #9ca3af;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: #ffffff;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        .social-links a {
+            color: #9ca3af;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        .social-links a:hover {
+            color: #60a5fa;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero p {
+                font-size: 1.1rem;
+            }
+
+            .programs-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .section-header h2 {
+                font-size: 2rem;
+            }
+
+            .nav-links {
+                gap: 1.5rem;
+            }
+
+            .footer-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .process-timeline:before {
+                left: 40px;
+            }
+
+            .step-number {
+                min-width: 80px;
+                height: 80px;
+                font-size: 1.5rem;
+            }
+
+            .process-step {
+                gap: 1.5rem;
+            }
+        }
+
+        /* Animations */
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        .hero-content {
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+    <script>
+        // FAQ Toggle Functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const faqItems = document.querySelectorAll('.faq-item');
+            
+            faqItems.forEach(item => {
+                const question = item.querySelector('.faq-question');
+                
+                question.addEventListener('click', () => {
+                    const isActive = item.classList.contains('active');
+                    
+                    // Close all other FAQs
+                    faqItems.forEach(otherItem => {
+                        otherItem.classList.remove('active');
+                    });
+                    
+                    // Toggle current FAQ
+                    if (!isActive) {
+                        item.classList.add('active');
+                    }
+                });
+            });
+        });
+    </script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">Growth Partners</div>
+            <div class="nav-links">
+                <a href="#programs">Programs</a>
+                <a href="#community">Community</a>
+                <a href="https://whop.com/growth-partners-agency" class="cta-nav">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Scale Your Business With <span class="highlight">Elite Marketing Systems</span></h1>
+            <p>Transform your marketing from guesswork into a predictable revenue engine. Join elite entrepreneurs who've cracked the code to sustainable growth.</p>
+            <div class="hero-buttons">
+                <a href="#programs" class="btn-primary">View Programs</a>
+                <a href="https://discord.gg/4qNQR77C" class="btn-secondary">Join Discord</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof -->
+    <section class="social-proof">
+        <p>Trusted by growth-focused entrepreneurs</p>
+        <div class="stats">
+            <div class="stat">
+                <div class="stat-number">500+</div>
+                <div class="stat-label">Businesses Scaled</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number">$50M+</div>
+                <div class="stat-label">Revenue Generated</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number">3.2x</div>
+                <div class="stat-label">Average ROI</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works">
+        <div class="section-header">
+            <h2>Your Path To Predictable Growth</h2>
+            <p>We've refined our process across 500+ successful partnerships. Here's exactly how we transform your marketing into a revenue engine.</p>
+        </div>
+
+        <div class="process-timeline">
+            <div class="process-step">
+                <div class="step-number">01</div>
+                <div class="step-content">
+                    <h3>Deep Dive Analysis</h3>
+                    <p>We audit your current marketing, analyze your competitors, identify gaps, and uncover hidden opportunities in your market. No stone left unturned.</p>
+                    <div class="step-duration">Week 1</div>
+                </div>
+            </div>
+
+            <div class="process-step">
+                <div class="step-number">02</div>
+                <div class="step-content">
+                    <h3>Strategic Blueprint</h3>
+                    <p>You receive a custom growth roadmap with prioritized action steps, messaging frameworks, funnel architecture, and campaign strategies designed specifically for your business.</p>
+                    <div class="step-duration">Week 2</div>
+                </div>
+            </div>
+
+            <div class="process-step">
+                <div class="step-number">03</div>
+                <div class="step-content">
+                    <h3>Implementation & Build</h3>
+                    <p>We build your campaigns, set up automations, optimize funnels, and create assets. For Empire Builder clients, we do the heavy lifting while you maintain full visibility.</p>
+                    <div class="step-duration">Weeks 3-6</div>
+                </div>
+            </div>
+
+            <div class="process-step">
+                <div class="step-number">04</div>
+                <div class="step-content">
+                    <h3>Launch & Optimize</h3>
+                    <p>Your campaigns go live with continuous monitoring. We track performance, run A/B tests, and make data-driven optimizations to maximize ROI.</p>
+                    <div class="step-duration">Week 7+</div>
+                </div>
+            </div>
+
+            <div class="process-step">
+                <div class="step-number">05</div>
+                <div class="step-content">
+                    <h3>Scale & Dominate</h3>
+                    <p>Once we hit profitability, we aggressively scale what works. Double down on winners, expand to new channels, and establish market dominance.</p>
+                    <div class="step-duration">Ongoing</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section id="programs" class="programs">
+        <div class="section-header">
+            <h2>Choose Your Growth Path</h2>
+            <p>Whether you need strategic direction or full implementation, we have a solution designed to scale your business profitably.</p>
+        </div>
+
+        <div class="programs-grid">
+            <!-- Revenue Catalyst System -->
+            <div class="program-card">
+                <span class="program-badge">Foundation</span>
+                <h3>Revenue Catalyst System</h3>
+                <div class="program-price">$697</div>
+                <p class="program-description">Transform your marketing from guesswork into a predictable growth machine with our comprehensive strategy package.</p>
+                
+                <ul class="program-features">
+                    <li>Complete market & competitor analysis</li>
+                    <li>High-converting customer acquisition funnels</li>
+                    <li>90-day implementation roadmap</li>
+                    <li>Campaign strategy & messaging framework</li>
+                    <li>Traffic & conversion optimization plan</li>
+                    <li>Lifetime access to resources</li>
+                </ul>
+
+                <a href="https://whop.com/growth-partners-agency/empire-builder-program/" class="btn-primary" style="width: 100%; text-align: center;">Get Started</a>
+            </div>
+
+            <!-- Empire Builder Program -->
+            <div class="program-card featured">
+                <span class="program-badge">Premium</span>
+                <h3>Empire Builder Program</h3>
+                <div class="program-price">$2,099.99</div>
+                <p class="program-description">We build your complete marketing engine while you focus on running your business. Done-with-you implementation at its finest.</p>
+                
+                <ul class="program-features">
+                    <li>Everything in Revenue Catalyst System</li>
+                    <li>Custom automation & funnel setup</li>
+                    <li>Conversion-optimized campaign builds</li>
+                    <li>Bi-weekly 1-on-1 strategy calls (6 months)</li>
+                    <li>Hands-on implementation support</li>
+                    <li>Performance tracking & optimization</li>
+                    <li>Priority access to our team</li>
+                    <li>Private community access</li>
+                </ul>
+
+                <a href="https://whop.com/growth-partners-agency/empire-builder-program/" class="btn-primary" style="width: 100%; text-align: center;">Start Building</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="section-header">
+            <h2>Real Results. Real Growth.</h2>
+            <p>Don't just take our word for it. See how we've transformed struggling businesses into revenue-generating machines.</p>
+        </div>
+
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <div class="company-info">
+                        <h4>TechFlow Solutions</h4>
+                        <p class="industry">SaaS Platform</p>
+                    </div>
+                    <div class="growth-badge">5.2x Revenue</div>
+                </div>
+                <p class="testimonial-text">"We were stuck at $18K/month with zero growth for 8 months. Growth Partners completely rebuilt our funnel strategy and ad campaigns. Within 4 months, we hit $95K/month. Six months in, we crossed $180K monthly recurring revenue. The ROI is insane."</p>
+                <div class="testimonial-footer">
+                    <p class="author">Marcus Chen</p>
+                    <p class="position">CEO & Founder</p>
+                </div>
+                <div class="metrics">
+                    <div class="metric">
+                        <span class="metric-value">$18K → $180K</span>
+                        <span class="metric-label">Monthly Revenue</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-value">4 months</span>
+                        <span class="metric-label">To 6-Figures</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card featured-testimonial">
+                <div class="testimonial-header">
+                    <div class="company-info">
+                        <h4>Elevate Fitness Co.</h4>
+                        <p class="industry">E-commerce Brand</p>
+                    </div>
+                    <div class="growth-badge">11x ROAS</div>
+                </div>
+                <p class="testimonial-text">"Our Facebook ads were bleeding money. We were spending $12K/month and barely breaking even. Growth Partners redesigned our entire acquisition strategy. Now we're spending $35K/month and generating $385K in revenue. They literally saved our business."</p>
+                <div class="testimonial-footer">
+                    <p class="author">Sarah Mitchell</p>
+                    <p class="position">Co-Founder</p>
+                </div>
+                <div class="metrics">
+                    <div class="metric">
+                        <span class="metric-value">$42K → $385K</span>
+                        <span class="metric-label">Monthly Revenue</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-value">917%</span>
+                        <span class="metric-label">Growth Rate</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <div class="company-info">
+                        <h4>Apex Consulting Group</h4>
+                        <p class="industry">B2B Services</p>
+                    </div>
+                    <div class="growth-badge">3.8x Growth</div>
+                </div>
+                <p class="testimonial-text">"We had leads but terrible conversion rates. Growth Partners rebuilt our entire sales funnel, automated our follow-up sequences, and optimized our messaging. Revenue doubled in 60 days. We're now consistently hitting $240K/month from $63K. Best investment we've ever made."</p>
+                <div class="testimonial-footer">
+                    <p class="author">James Rodriguez</p>
+                    <p class="position">Managing Partner</p>
+                </div>
+                <div class="metrics">
+                    <div class="metric">
+                        <span class="metric-value">$63K → $240K</span>
+                        <span class="metric-label">Monthly Revenue</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-value">60 days</span>
+                        <span class="metric-label">To Double Revenue</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <div class="company-info">
+                        <h4>Luxe Home Interiors</h4>
+                        <p class="industry">Luxury Retail</p>
+                    </div>
+                    <div class="growth-badge">6.1x Revenue</div>
+                </div>
+                <p class="testimonial-text">"After 2 years of struggling to break $25K/month, we were ready to shut down. Growth Partners showed us we had a positioning problem, not a product problem. They rebuilt our brand strategy and customer acquisition. We hit $152K last month. They literally saved our dream."</p>
+                <div class="testimonial-footer">
+                    <p class="author">Amanda Foster</p>
+                    <p class="position">Owner</p>
+                </div>
+                <div class="metrics">
+                    <div class="metric">
+                        <span class="metric-value">$22K → $152K</span>
+                        <span class="metric-label">Monthly Revenue</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-value">5 months</span>
+                        <span class="metric-label">To Transform</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Section -->
+    <section id="community" class="community">
+        <div class="community-content">
+            <h2>Join The Growth Partners Community</h2>
+            <p>Connect with ambitious entrepreneurs, share insights, get feedback, and access exclusive resources. Our Discord community is where strategy meets execution.</p>
+            <a href="https://discord.gg/4qNQR77C" class="discord-btn">Join Discord Community</a>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="section-header">
+            <h2>Frequently Asked Questions</h2>
+            <p>Everything you need to know before joining Growth Partners</p>
+        </div>
+
+        <div class="faq-container">
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>How long until I see results?</h3>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Most clients see measurable improvements within 30-45 days. However, substantial revenue growth typically occurs between months 2-4 as we optimize and scale what's working. The Empire Builder Program includes 6 months of support to ensure you achieve and maintain significant growth.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>What's the difference between Revenue Catalyst and Empire Builder?</h3>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Revenue Catalyst gives you the complete strategic blueprint and roadmap—perfect if you have a team to implement. Empire Builder is our done-with-you program where we actually build and implement everything alongside you, plus provide ongoing optimization and bi-weekly strategy calls for 6 months.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>Do I need a large marketing budget to work with you?</h3>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>While ad spend is separate from our program fees, we typically recommend a minimum of $2,000-$5,000/month for paid advertising to see meaningful results. However, our strategies include organic growth tactics and conversion optimization that don't require large ad budgets initially.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>What industries do you work with?</h3>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>We've successfully scaled businesses across SaaS, E-commerce, B2B services, coaching/consulting, and retail. Our methodology adapts to any industry with a proven product-market fit. If you're generating at least $10K/month and ready to scale, we can help.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>How much time do I need to commit?</h3>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Revenue Catalyst requires 5-10 hours for initial onboarding and review sessions. Empire Builder clients should budget 2-3 hours weekly for strategy calls and collaboration. We handle the execution, you focus on high-level decisions and providing business insights.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>Can I upgrade from Revenue Catalyst to Empire Builder later?</h3>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Absolutely! Many clients start with Revenue Catalyst to get the strategic foundation, then upgrade to Empire Builder when they're ready for hands-on implementation support. Your initial investment will be credited toward the upgrade.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>Do you offer payment plans?</h3>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Yes, we offer flexible payment plans for the Empire Builder Program. Contact our team through Discord or the Whop platform to discuss options that work for your business.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>What if I'm not satisfied with the program?</h3>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>We're committed to your success. While we don't offer refunds due to the nature of our done-with-you service and immediate delivery of strategic assets, we guarantee you'll receive everything outlined in your program. If you're not satisfied, we'll work with you until you are.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-content">
+            <h2>Ready To Scale Your Business?</h2>
+            <p>Stop leaving growth on the table. Choose your program and start building your empire today.</p>
+            <a href="https://whop.com/growth-partners-agency" class="btn-primary" style="font-size: 1.2rem; padding: 1.2rem 3rem;">View All Programs</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="logo">Growth Partners</div>
+            <div class="footer-links">
+                <a href="#programs">Programs</a>
+                <a href="#community">Community</a>
+                <a href="https://whop.com/growth-partners-agency">Get Started</a>
+            </div>
+            <div class="social-links">
+                <a href="https://twitter.com/ScaleWithGP" target="_blank">X (Twitter)</a>
+                <a href="https://discord.gg/4qNQR77C" target="_blank">Discord</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
